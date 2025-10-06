@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bdhmespb7v27b"]
+
+[ext_resource type="Texture2D" uid="uid://s50oda1g3lbc" path="res://sprite/assitts/Luneblade - Little Axion (Free)/Luneblade - Little Axion (Free)/Sprite Sheet/corpse.png" id="1_vrhas"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wc50s"]
+size = Vector2(35, 15)
+
+[node name="dede" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_vrhas")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2.5, 8)
+shape = SubResource("RectangleShape2D_wc50s")
