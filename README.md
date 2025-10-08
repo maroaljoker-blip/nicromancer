@@ -1,7 +1,5 @@
-# week-1-project
-advanture
-A D for movment
-space to jump
-when you see (you made it) game ends
-you have to collect all the coins to pass
-try not to die once and finally have fun.
+# week-5-project
+adventure game while you have to use your mind to avoid death.
+A or Left arrrow to move left D or left arrow to move right space or W to jump
+game endies when you see you made it
+plz reed the lapels in the game.
